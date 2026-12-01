@@ -590,7 +590,7 @@ function Index() {
                 Sistemas digitales y automatizaciones <span className="text-brand">a tu medida</span>
               </h1>
               <p className="mt-6 max-w-[52ch] text-pretty font-body text-base leading-relaxed text-slate-400 md:text-lg">
-                Creo aplicaciones, sistemas y sitios web para emprendedores, comercios y negocios, que ayudan a organizar pedidos, controlar el stock o gestionar turnos, gestionar cobros, responder consultas de clientes, entre otras tareas.
+                Creo aplicaciones, sistemas y sitios web para emprendedores, comercios y negocios, que ayudan a organizar pedidos, controlar el stock o gestionar turnos, cobros, responder consultas de clientes, entre otras tareas.
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
                 <a
