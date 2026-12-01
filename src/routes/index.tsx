@@ -590,9 +590,9 @@ function Index() {
                 Sistemas digitales y automatizaciones <span className="text-brand">a tu medida</span>
               </h1>
               <p className="mt-6 max-w-[52ch] text-pretty font-body text-base leading-relaxed text-slate-400 md:text-lg">
-                Creo aplicaciones, sistemas y sitios web para emprendedores, comercios y negocios.
-                Que te ayudan a organizar pedidos, controlar el stock o gestionar turnos, gestionar
-                cobros, responder consultas de clientes, entre otras tareas.
+                Creo aplicaciones, sistemas digitales, sitios web y automatizaciones para
+                emprendedores, comercios y negocios, según lo que necesitan organizar, gestionar o
+                mejorar.
               </p>
               <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
                 <a
@@ -779,21 +779,15 @@ function Index() {
             </p>
             <DemoRequestForm />
             <div className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 font-body text-sm text-slate-400">
-              <div className="flex w-full flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
-                <p className="max-w-[46ch] text-pretty leading-relaxed sm:text-left">
-                  ¿Tenés una idea para tu negocio? Contame qué querés resolver y cómo lo hacés hoy.
-                  Con eso podemos ver qué solución tendría sentido para vos.
-                </p>
               <a
                  href="https://wa.me/5493434705750"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex shrink-0 items-center gap-2 transition-colors hover:text-white"
+                className="inline-flex items-center gap-2 transition-colors hover:text-white"
               >
                  <MessageCircle className="size-4 text-brand" />
                  +54 9 343 470-5750
               </a>
-              </div>
               <a
                 href="https://mail.google.com/mail/?view=cm&fs=1&to=gama.70.maga@gmail.com"
                 target="_blank"
