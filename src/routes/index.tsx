@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight, Eye, Mail, MessageCircle, X } from "lucide-react";
+import { ArrowUpRight, Eye, Instagram, Mail, MessageCircle, X } from "lucide-react";
 import {
   Accordion,
   AccordionContent,
@@ -476,22 +476,32 @@ const FAQS = [
   {
     question: "¿En cuánto tiempo está lista una solución?",
     answer:
-      "Una vez que coordinemos lo que tu negocio necesita, tenés una primera versión lista para usar en solo 2 a 3 días hábiles.",
-  },
-  {
-    question: "¿Incluye soporte técnico y material de ayuda?",
-    answer:
-      "Sí. Junto con la herramienta entregamos una Guía de Uso con instrucciones sencillas y claras para vos o tu equipo, además de 15 días de soporte técnico de puesta en marcha para resolver cualquier duda inicial. Finalizado ese período, las nuevas funciones, modificaciones o mantenimientos evolutivos se presupuestan por separado.",
+      "El plazo depende del alcance y la complejidad del proyecto. Después de revisar cómo trabajás y acordar qué vamos a implementar, te indico el plazo estimado de entrega en la propuesta, antes de empezar.",
   },
   {
     question: "¿Cómo se integran las herramientas con mi negocio?",
     answer:
-      "Son aplicaciones web accesibles desde cualquier navegador o celular, configuradas para enviar reservas, datos o pedidos estructurados directamente al WhatsApp y correo del negocio, sin instalaciones complicadas.",
+      "Las aplicaciones web se pueden usar desde el navegador de la compu o del celular. Según el proyecto, podemos conectarlas con herramientas que ya usás. Por ejemplo, un catálogo puede armar el pedido con los productos elegidos para que tu cliente te lo envíe por WhatsApp.",
+  },
+  {
+    question: "¿Cómo recibo mi sistema?",
+    answer:
+      "Si desarrollamos una aplicación web, te comparto el enlace y te muestro cómo usar las funciones principales. Si hace falta configurar accesos o conectar alguna herramienta, acordamos esos pasos antes de la entrega.",
+  },
+  {
+    question: "¿Incluye soporte técnico y material de ayuda?",
+    answer:
+      "Sí. Recibís una guía de uso y 15 días de soporte técnico para resolver dudas durante la puesta en marcha. Las funciones nuevas, las modificaciones y el mantenimiento posterior se presupuestan por separado.",
   },
   {
     question: "¿Los sistemas tienen costo de mantenimiento mensual?",
     answer:
-      "La mayoría de las soluciones operan sobre infraestructura en la nube con planes base gratuitos o de muy bajo costo. Solo proyectos con alto volumen de almacenamiento o automatizaciones complejas requieren mantenimiento específico.",
+      "Depende del proyecto. Si tu solución necesita alojamiento, mantenimiento o algún servicio externo con costo recurrente, te lo detallo en la propuesta antes de empezar.",
+  },
+  {
+    question: "¿Cómo se paga el proyecto?",
+    answer:
+      "Antes de empezar, te envío una propuesta con el presupuesto y las opciones de pago disponibles para tu proyecto. Acordamos juntos la modalidad de pago.",
   },
 ];
 
@@ -648,7 +658,7 @@ function Index() {
             <span className="text-brand/70">“</span>Las tareas del negocio tienen que seguir haciéndose; lo que cambia es que ya no tenés que hacerlas vos.<span className="text-brand/70">”</span>
           </blockquote>
           <p className="mx-auto mt-6 max-w-[52ch] font-body text-base leading-relaxed text-slate-400">
-            En GAIA encontrarás sistemas y automatizaciones a medida para que las tareas diarias funcionen solas y puedas enfocarte en lo que de verdad importa.
+            Diseño sistemas para organizar y automatizar tareas repetitivas, como actualizar el stock al registrar una venta o recibir pedidos ordenados por WhatsApp.
           </p>
         </div>
       </section>
@@ -679,7 +689,7 @@ function Index() {
               Cómo funciona
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-[-0.02em] text-white text-balance md:text-4xl">
-              Del caos al flujo en cuatro pasos
+              Cómo trabajo con vos
             </h2>
           </div>
           <div className="mt-14 grid gap-x-6 gap-y-10 md:grid-cols-4">
@@ -787,6 +797,15 @@ function Index() {
                  <Mail className="size-4 text-brand2" />
                  gama.70.maga@gmail.com
               </a>
+              <a
+                href="https://www.instagram.com/gaia.iatumedida/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 transition-colors hover:text-white"
+              >
+                <Instagram className="size-4 shrink-0 text-brand" aria-hidden="true" />
+                @gaia.iatumedida
+              </a>
             </div>
           </div>
         </div>
@@ -853,6 +872,17 @@ function Index() {
                   className="transition-colors hover:text-white"
                 >
                   gama.70.maga@gmail.com
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/gaia.iatumedida/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 transition-colors hover:text-white"
+                >
+                  <Instagram className="size-4 shrink-0 text-brand" aria-hidden="true" />
+                  @gaia.iatumedida
                 </a>
               </li>
               <li>
